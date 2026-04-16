@@ -1,0 +1,21 @@
+
+
+.product-card{
+    height:400px;
+    width:250px;
+    border:1px solid rgb(170, 166, 166);
+    border-radius: 5px;
+    margin:5px;
+    text-align: center;
+
+}
+.product-card img {
+    width:130px;
+    height:170px;
+}
+
+.footer{
+    height:40px;
+    padding:10px;
+    margin:10px;
+}
